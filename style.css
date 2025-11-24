@@ -3,9 +3,25 @@
 
 }
 
+
+
 [class^="col"]{
+
+    /*DEBUG
     border: 1px solid red;
+    */
 }
+
+[class^="row"]{
+    color: white;
+    text-align: start;
+    margin-bottom: 40px;
+}
+
+h3{
+    margin-bottom: 40px;
+}
+
 
 .row-first{
     height: 150px;
@@ -19,3 +35,44 @@
 .row-third{
     height: 200px;
 }
+
+.color-gost{
+    background-color:ghostwhite ;
+}
+
+.color-grey{
+    background-color: grey;
+}
+
+.color-blue{
+    background-color: dodgerblue;
+}
+
+.color-forest{
+    background-color: forestgreen;
+}
+
+.color-or{
+    background-color: orangered;
+}
+
+.color-lb{
+    background-color: lightskyblue;
+}
+
+.color-orange{
+    background-color:orange;
+}
+
+.color-black{
+    background-color: black;
+}
+
+.text-black{
+    color: black;
+}
+
+.col-sm-6 {
+    flex-wrap: wrap;
+}
+
