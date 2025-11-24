@@ -1,0 +1,21 @@
+.container{
+    text-align: center;
+
+}
+
+[class^="col"]{
+    border: 1px solid red;
+}
+
+.row-first{
+    height: 150px;
+
+}
+
+.row-second{
+    height: 100px;
+}
+
+.row-third{
+    height: 200px;
+}
